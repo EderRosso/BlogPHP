@@ -1,0 +1,37 @@
+[
+    {
+        "id": "1",
+        "titulo": "O que é hardware",
+        "conteudo": "<p>Hardware é a parte física de um computador, tudo aquilo que você pode tocar (como o processador, memória RAM, disco rígido, placa de vídeo, monitor, teclado, mouse, etc). Sem o hardware, não haveria um meio físico para executar os programas.<\/p><p>Os principais componentes incluem a placa-mãe, que interliga tudo, e a CPU, que processa a maioria das informações.<\/p>",
+        "resumo": "Entenda o conceito de hardware e conheça as principais peças que compõem o seu computador.",
+        "data": "2026-03-10"
+    },
+    {
+        "id": "2",
+        "titulo": "Diferença entre RAM e SSD",
+        "conteudo": "<p>A memória RAM e o SSD (Solid State Drive) têm papéis distintos no seu dispositivo.<\/p><p>A <strong>RAM<\/strong> é a memória de curto prazo. Ela guarda os arquivos e dados dos programas que estão sendo utilizados no momento, permitindo acesso muito rápido, mas perde tudo quando o PC é desligado.<\/p><p>O <strong>SSD<\/strong> é o armazenamento de longo prazo. É onde os arquivos, sistema operacional e programas ficam instalados permanentemente.<\/p>",
+        "resumo": "Descubra qual a função de cada tipo de memória e por que você precisa de ambas.",
+        "data": "2026-03-11"
+    },
+    {
+        "id": "3",
+        "titulo": "O que é sistema operacional",
+        "conteudo": "<p>Um Sistema Operacional (SO) é o software principal que gerencia o hardware do computador e fornece serviços para os programas de computador.<\/p><p>Exemplos comuns incluem Windows, macOS e Linux para PCs, além de Android e iOS para smartphones.<\/p>",
+        "resumo": "Saiba o que é um sistema operacional e qual o seu papel no funcionamento do computador.",
+        "data": "2026-03-12"
+    },
+    {
+        "id": "4",
+        "titulo": "O que é computação em nuvem",
+        "conteudo": "<p>Computação em nuvem (ou Cloud Computing) é a entrega de serviços de computação — incluindo servidores, armazenamento, bancos de dados, redes, software — pela Internet (\"a nuvem\").<\/p><p>Isso permite acessar arquivos e usar aplicativos de qualquer lugar, sem precisar instalá-los ou armazená-los no seu próprio computador.<\/p>",
+        "resumo": "Entenda como funciona a tecnologia por trás do Google Drive, Netflix e outros grandes serviços.",
+        "data": "2026-03-13"
+    },
+    {
+        "id": "5",
+        "titulo": "O que é um navegador",
+        "conteudo": "<p>Um navegador web (ou browser) é um programa de software que permite visualizar e interagir com todas as informações na World Wide Web.<\/p><p>Exemplos populares são o Google Chrome, Mozilla Firefox, Microsoft Edge e Safari. Eles pegam o código recebido da internet (como HTML e CSS) e transformam na página visual que você lê agora.<\/p>",
+        "resumo": "Uma explicação simples sobre como softwares como Chrome e Edge funcionam.",
+        "data": "2026-03-13"
+    }
+]

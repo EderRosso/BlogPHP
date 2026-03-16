@@ -1,0 +1,37 @@
+[
+    {
+        "id": "1",
+        "nome": "SSD 480GB Kingston",
+        "descricao": "Melhore a velocidade do seu PC com um SSD de 480GB da Kingston. Ideal para sistema operacional e jogos.",
+        "link": "https:\/\/www.amazon.com.br\/dp\/B01N0TQPQB",
+        "data": "2026-03-10"
+    },
+    {
+        "id": "2",
+        "nome": "Mouse Gamer Logitech G203",
+        "descricao": "Mouse gamer com sensor de alta precisão e iluminação RGB. Ótimo custo-benefício para jogadores.",
+        "link": "https:\/\/www.amazon.com.br\/dp\/B087LXCTFJ",
+        "data": "2026-03-11"
+    },
+    {
+        "id": "3",
+        "nome": "Teclado Mecânico Redragon Kumara",
+        "descricao": "Teclado mecânico compacto, switches Outemu, ideal para digitação e jogos competitivos.",
+        "link": "https:\/\/www.amazon.com.br\/dp\/B07VX2F6B8",
+        "data": "2026-03-12"
+    },
+    {
+        "id": "4",
+        "nome": "Notebook Lenovo IdeaPad 3",
+        "descricao": "Notebook básico excelente para estudos e trabalho de escritório, processador Ryzen e 8GB de RAM.",
+        "link": "https:\/\/www.amazon.com.br\/dp\/B0BRL8X6K3",
+        "data": "2026-03-13"
+    },
+    {
+        "id": "5",
+        "nome": "teste",
+        "descricao": "teste de produtos",
+        "link": "https:\/\/amzn.to\/3NdFDRH",
+        "data": "2026-03-13"
+    }
+]

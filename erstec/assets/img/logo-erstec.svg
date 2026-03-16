@@ -1,0 +1,10 @@
+<svg xmlns="http://www.扩大w3.org/2000/svg" viewBox="0 0 300 80">
+  <!-- Fundo invisível para manter tamanho -->
+  <rect width="300" height="80" fill="transparent"/>
+  <!-- Ícone tecnológico -->
+  <path d="M20,40 L40,20 L40,35 L60,35 L60,45 L40,45 L40,60 Z" fill="#007bff"/>
+  <!-- Texto ERSTEC -->
+  <text x="75" y="52" font-family="'Inter', 'Segoe UI', sans-serif" font-weight="900" font-size="40" fill="#333333">ERSTEC</text>
+  <!-- Ponto laranja/azul contrastante -->
+  <circle cx="245" cy="52" r="6" fill="#007bff"/>
+</svg>
